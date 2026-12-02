@@ -15,8 +15,9 @@ lessons.
 3. Press NVDA+Shift+C.
 
 The test build replaces the NVDA Coach you have now. Your lesson progress
-stays. To go back, [download NVDA Coach 1.7.1](https://github.com/tonygeb23/nvdaCoach-/releases/download/v1.7.1/nvdaCoach-1.7.1.nvda-addon)
-and open it.
+stays. To go back, [download NVDA Coach 1.7.2](https://github.com/tonygeb23/nvdaCoach-/releases/download/v1.7.2/nvdaCoach-1.7.2.nvda-addon)
+and open it. If NVDA's Add-on Store offers NVDA Coach 1.7.2 as an update,
+installing it does the same: it replaces the test build.
 
 Test builds are unfinished, so expect rough edges.
 
