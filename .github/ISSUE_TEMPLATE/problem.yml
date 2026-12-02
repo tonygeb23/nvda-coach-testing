@@ -1,0 +1,47 @@
+name: Report a problem
+description: Something in an NVDA Coach test build went wrong.
+title: "[Problem]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for testing. One problem per report, please.
+  - type: input
+    id: build
+    attributes:
+      label: Which test build?
+      description: It is in the title of the release you downloaded.
+      placeholder: typing prototype 2
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you pressed, step by step, and what NVDA said.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Fill in what you know, and leave out what you do not.
+      value: |
+        NVDA version:
+        Desktop or laptop keyboard layout:
+        Windows version:
+        Keyboard language (for example US or UK):
+        Synthesizer:
+        Braille display:
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: NVDA log (optional)
+      description: If something stopped working, open the NVDA menu, then Tools, then View log. Copy the lines from around the time it happened and paste them here.
+      render: text

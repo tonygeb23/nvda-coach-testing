@@ -1,0 +1,16 @@
+name: Testing idea
+description: Suggest something testers should try.
+title: "[Testing idea]: "
+labels: ["testing idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should testers try?
+      description: The steps, and what should happen.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What could it catch? (optional)

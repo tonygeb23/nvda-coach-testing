@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Comments and questions
+    url: https://github.com/tonygeb23/nvda-coach-testing/discussions
+    about: Talk about NVDA Coach test builds, ask a question, or share an idea.

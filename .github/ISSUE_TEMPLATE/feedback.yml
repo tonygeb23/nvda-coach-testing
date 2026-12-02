@@ -1,0 +1,25 @@
+name: Feedback or a suggestion
+description: Tell us what you think of part of NVDA Coach, or suggest a change.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Which test build?
+      description: It is in the title of the release you downloaded.
+      placeholder: typing prototype 2
+  - type: input
+    id: area
+    attributes:
+      label: Which part?
+      description: For example the typing lessons, the keyboard explorer, the speed test, screen reader training, or the menus.
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What works, what does not, and what you would change.
+    validations:
+      required: true
